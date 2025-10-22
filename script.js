@@ -19,7 +19,7 @@ btn.addEventListener('click', () => {
 
   const w = window.innerWidth;
   if (w < 800) {
-    // Für jeden px kleiner als 800 → 1 px weiter nach links, max 200 px bei 600 px
+    // Für jeden px kleiner als 800 → 1 px weiter nach links, max 74 px bei 726 px
     const shift = Math.min(800 - w, 74);
     // aktuelle Position holen und verschieben
     const currentLeft = parseFloat(shared.style.left) || 0;
